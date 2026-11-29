@@ -32,6 +32,7 @@ decision to deployment and operations.
 | --- | --- | --- |
 | [**DubEval**](https://github.com/shox17/DubEval) | Desktop app that checks a dub's timing, speech, voice and meaning against the original and ranks 2–8 dubs. Signed Windows and macOS releases. | Python · Electron · faster-whisper · ONNX Runtime · LLM APIs |
 | [**Dubbing QA Studio**](https://github.com/shox17/dubbing-evaluation-tool) | Automatic quality reports for Perso AI dubs: paste a share link, get a verdict, every problem as a time range, and a ranking of 2–8 dubs. Web app, CLI, REST API and Docker. | Python · Whisper · librosa · Streamlit · Docker |
+| [**MooGuard**](https://shokh.dev/projects/mooguard/) 🏆 | Landslide early-warning system for farms, 1st place at Inha's 2026 Capstone Design Competition. Technical lead: Raspberry Pi sensor device with 3-level alert logic, Supabase backend and Korean farm dashboard. | Raspberry Pi · IoT sensors · React · Supabase |
 | [**ElectraHub**](https://electrahub.store) | Electronics marketplace for South Korea in English, Korean and Russian. ([API](https://github.com/shox17/ElectraHub) · [client](https://github.com/shox17/ElectraHub-Client)) | NestJS · GraphQL · MongoDB · Next.js · WebSocket · Docker |
 | [**Facet Gold**](https://github.com/shox17/facet-gold) | Online jewellery shop with an admin panel. ([storefront](https://github.com/shox17/facet-gold-react)) | Express · TypeScript · MongoDB · React · Redux Toolkit |
 
