@@ -19,7 +19,7 @@ I'm a software engineer with **2+ years** of hands-on experience across backend 
 systems, AI inference pipelines and cloud operations. I like owning a problem end to end, from the first design
 decision to deployment and operations.
 
-- **Now:** building [DubEval](https://github.com/shox17/DubEval), the open-source dubbing quality evaluator for
+- **Now:** building [DubEval](https://dubeval.com), the open-source dubbing quality evaluator for
   Perso AI at **ESTsoft** (Seoul).
 - **Before:** full-stack engineer at **Riskified** (remote, part-time) on a fraud-detection platform with 30K+ MAU,
   where I cut real-time latency by 40%; backend engineer at **SOFTIT** (remote, part-time) in Tashkent.
@@ -30,7 +30,7 @@ decision to deployment and operations.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**DubEval**](https://github.com/shox17/DubEval) | Desktop app that checks a dub's timing, speech, voice and meaning against the original and ranks 2–8 dubs. Signed Windows and macOS releases. | Python · Electron · faster-whisper · ONNX Runtime · LLM APIs |
+| [**DubEval**](https://dubeval.com) | Free, open-source desktop app that checks a dub's timing, speech, voice and meaning against the original and ranks 2–8 dubs. Signed Windows and macOS releases, 12 languages. ([site](https://dubeval.com) · [code](https://github.com/shox17/DubEval)) | Python · Electron · faster-whisper · ONNX Runtime · LLM APIs |
 | [**Dubbing QA Studio**](https://github.com/shox17/dubbing-evaluation-tool) | Automatic quality reports for Perso AI dubs: paste a share link, get a verdict, every problem as a time range, and a ranking of 2–8 dubs. Web app, CLI, REST API and Docker. | Python · Whisper · librosa · Streamlit · Docker |
 | [**MooGuard**](https://shokh.dev/projects/mooguard/) 🏆 | Landslide early-warning system for farms, 1st place at Inha's 2026 Capstone Design Competition. Technical lead: Raspberry Pi sensor device with 3-level alert logic, Supabase backend and Korean farm dashboard. | Raspberry Pi · IoT sensors · React · Supabase |
 | [**ElectraHub**](https://electrahub.store) | Electronics marketplace for South Korea in English, Korean and Russian. ([API](https://github.com/shox17/ElectraHub) · [client](https://github.com/shox17/ElectraHub-Client)) | NestJS · GraphQL · MongoDB · Next.js · WebSocket · Docker |
