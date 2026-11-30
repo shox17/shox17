@@ -24,7 +24,7 @@ decision to deployment and operations.
 - **Before:** full-stack engineer at **Riskified** (remote, part-time) on a fraud-detection platform with 30K+ MAU,
   where I cut real-time latency by 40%; backend engineer at **SOFTIT** (remote, part-time) in Tashkent.
 - **Education:** B.B.A., **Inha University** (GPA 4.0 / 4.5), winner of the 2026 Capstone Design Competition.
-- **Languages:** Uzbek (native) · English (fluent) · Russian (intermediate) · Korean (intermediate, TOPIK 3–4)
+- **Languages:** Uzbek (native) · English (fluent) · Russian (intermediate) · Korean (intermediate, TOPIK 3)
 
 ### Featured projects
 
