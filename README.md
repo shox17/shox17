@@ -19,8 +19,8 @@ I'm a software engineer with **2+ years** of hands-on experience across backend 
 systems, AI inference pipelines and cloud operations. I like owning a problem end to end, from the first design
 decision to deployment and operations.
 
-- **Now:** main developer of [Perso LiveTranslate Meet](https://meet.perso.ai/), a real-time meeting interpreter, and [DubEval](https://dubeval.com), the open-source dubbing quality evaluator for
-  Perso AI at **ESTsoft** (Seoul).
+- **Now:** main developer of [Perso LiveTranslate Meet](https://meet.perso.ai/), a real-time meeting interpreter, and [DubEval](https://dubeval.com), an open-source dubbing quality checker,
+  at **ESTsoft** (Seoul).
 - **Before:** full-stack engineer at **Riskified** (remote, part-time) on a fraud-detection platform with 30K+ MAU,
   where I cut real-time latency by 40%; backend engineer at **SOFTIT** (remote, part-time) in Tashkent.
 - **Education:** B.B.A., **Inha University** (GPA 4.0 / 4.5), winner of the 2026 Capstone Design Competition.
