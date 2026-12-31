@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Shokhrukh (John) Ochilov</h1>
+<h1 align="center">Hi, I'm Shokhrukh (John)</h1>
 
 <p align="center">
   <b>Software Engineer at ESTsoft · Perso AI</b><br>
@@ -33,7 +33,7 @@ decision to deployment and operations.
 | [**Perso LiveTranslate Meet**](https://meet.perso.ai/) | Real-time, two-way meeting interpreter for Windows and Mac (ESTsoft, public beta). Main developer: desktop app, streaming translation pipeline, cloud backend and signed releases. ([case study](https://shokh.dev/projects/livetranslate-meet/)) | Electron · Python · FastAPI · WebSocket · LLM APIs · ONNX Runtime |
 | [**DubEval**](https://dubeval.com) | Free, open-source desktop app (built at ESTsoft) that checks a dub against its original (timing, speech, voice, translation, lip sync) and ranks 2–8 dubs. 9 releases in 4 weeks; caught 102 of 112 planted problems; 2,167 tests on 3-OS CI. ([site](https://dubeval.com) · [code](https://github.com/shox17/DubEval)) | Python · Electron · faster-whisper · ONNX Runtime · FastAPI · LLM APIs |
 | [**Dubbing QA Studio**](https://github.com/shox17/dubbing-evaluation-tool) | Automatic quality reports for Perso AI dubs: paste a share link, get a verdict, every problem as a time range, and a ranking of 2–8 dubs. Web app, CLI, REST API and Docker. | Python · Whisper · librosa · Streamlit · Docker |
-| [**MooGuard**](https://shokh.dev/projects/mooguard/) 🏆 | Landslide early-warning system for farms, 1st place at Inha's 2026 Capstone Design Competition. Technical lead: Raspberry Pi sensor device with 3-level alert logic, Supabase backend and Korean farm dashboard. | Raspberry Pi · IoT sensors · React · Supabase |
+| [**MooGuard**](https://shokh.dev/projects/mooguard/) 🏆 | Landslide early-warning system for farms, winner of Inha's 2026 Capstone Design Competition. Technical lead: Raspberry Pi sensor device with 3-level alert logic, Supabase backend and Korean farm dashboard. | Raspberry Pi · IoT sensors · React · Supabase |
 | [**ElectraHub**](https://electrahub.store) | Electronics marketplace for South Korea in English, Korean and Russian. ([API](https://github.com/shox17/ElectraHub) · [client](https://github.com/shox17/ElectraHub-Client)) | NestJS · GraphQL · MongoDB · Next.js · WebSocket · Docker |
 | [**Facet Gold**](https://github.com/shox17/facet-gold) | Online jewellery shop with an admin panel. ([storefront](https://github.com/shox17/facet-gold-react)) | Express · TypeScript · MongoDB · React · Redux Toolkit |
 
